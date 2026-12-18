@@ -1,0 +1,7 @@
+revolte:
+  version: '1.0'
+  project: First project
+  appName: First app
+  env:
+    production:
+      branch: main
